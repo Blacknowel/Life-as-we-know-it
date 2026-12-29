@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101321">
+  <title>FACE SWITCH LIVE</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">◈</span> FACE SWITCH <b>LIVE</b></a>
+    <span class="status"><i></i> Browser face studio</span>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <p class="eyebrow">YOUR CAMERA · YOUR CHARACTER</p>
+      <h1>Step into<br><span>another world.</span></h1>
+      <p class="sub">Try playful, fictional face effects that follow your expressions and head movement.</p>
+      <div class="privacy"><span>♢</span><div><b>Private by design</b><small>Camera processing happens in your browser. Nothing is uploaded by this demo.</small></div></div>
+    </section>
+
+    <section class="studio">
+      <div class="preview-head"><div><b>LIVE PREVIEW</b><small id="statusText">Camera is off</small></div><span class="live-pill"><i></i> PREVIEW</span></div>
+      <div class="preview" id="preview">
+        <video id="video" playsinline muted></video>
+        <canvas id="overlay"></canvas>
+        <div class="placeholder" id="placeholder"><div class="camera-icon">◉</div><b>Your character will appear here</b><small>Allow camera access to begin.</small></div>
+        <div class="preview-label" id="effectLabel">NO EFFECT SELECTED</div>
+      </div>
+      <div class="controls">
+        <button class="primary" id="startBtn">Start camera</button>
+        <button class="secondary" id="stopBtn" disabled>Stop camera</button>
+        <button class="secondary" id="snapshotBtn" disabled>Take snapshot</button>
+      </div>
+      <p class="hint" id="hint">Choose a character, then start your camera.</p>
+    </section>
+
+    <aside class="effects">
+      <div class="section-heading"><div><p class="eyebrow">THE COLLECTION</p><h2>Choose a face</h2></div><span class="count">04 EFFECTS</span></div>
+      <div class="effect-list">
+        <button class="effect selected" data-effect="cyber">
+          <span class="effect-art cyber-art">✦</span><span><b>Cyber Hero</b><small>Neon visor · electric details</small></span><span class="check">✓</span>
+        </button>
+        <button class="effect" data-effect="fox">
+          <span class="effect-art fox-art">狐</span><span><b>Moon Fox</b><small>Fox ears · moon markings</small></span><span class="check">✓</span>
+        </button>
+        <button class="effect" data-effect="alien">
+          <span class="effect-art alien-art">✧</span><span><b>Pixel Alien</b><small>Cosmic eyes · antenna</small></span><span class="check">✓</span>
+        </button>
+        <button class="effect" data-effect="royal">
+          <span class="effect-art royal-art">♛</span><span><b>Royal Star</b><small>Golden crown · star glow</small></span><span class="check">✓</span>
+        </button>
+      </div>
+      <div class="note"><b>About these effects</b><p>This starter uses decorative, fictional overlays—not a realistic identity replacement. It is designed for fun and clearly labelled use.</p></div>
+    </aside>
+  </main>
+
+  <footer>FACE SWITCH LIVE <span>·</span> Prototype 01 <span>·</span> Camera access is controlled by you</footer>
+  <script type="module">
+    // Keeps the page useful if module loading is delayed; app.js owns all interactions.
+  </script>
+</body>
+</html>
